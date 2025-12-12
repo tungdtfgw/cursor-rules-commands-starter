@@ -1,7 +1,7 @@
-Chỉ sử dụng khi mới clone project này về để bắt đầu làm việc với 1 project mới. Nếu project đã có những file, thư mục khác ngoài các thư mục commands và rules trong .cursor và file README.md thì cảnh báo người dùng không sử dụng lệnh này.
-Quy trình:
-Xóa thông tin về git của project cũ.
-Khởi tạo git cho project mới.
-Thêm các file và thư mục hiện tại vào project mới.
-Commit thay đổi.
-Push lên remote (cần đường dẫn của remote, nếu chưa có remote thì hỏi lại người dùng, tên branch mặc định là main nếu người dùng không chỉ định).
+Use only when cloning this template to start a new project. If the project already has files or folders beyond `.cursor/commands`, `.cursor/rules`, `.gitignore` and `README.md`, warn the user not to run this command.
+Process:
+Remove old project git info.
+Initialize git for the new project.
+Add current files and folders to the new project.
+Commit the changes.
+Push to remote (need the remote URL; if none, ask the user; default branch name is main unless specified).

@@ -1,1 +1,1 @@
-Tự động pull code từ remote vào local. Nếu có confict, gợi ý cách giải quyết.
+Automatically pull code from remote to local. If conflicts occur, suggest how to resolve them.

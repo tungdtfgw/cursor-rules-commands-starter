@@ -1,26 +1,26 @@
-Tuân thủ quy trình merge an toàn. Merge branch hiện tại vào main đến khi hoàn thành commit.
-Nếu có conflict, hỏi người dùng có muốn fix conflict hay không. Nếu có, sửa conflict tùy theo loại conflict gợi ý hướng giải quyết.
+Follow a safe merge workflow. Merge the current branch into main and complete the commit.
+If conflicts appear, ask the user whether to fix them. If yes, resolve based on conflict type and suggest solutions.
 
-Quy trình merge tham khảo:
+Reference merge steps:
 
-# 0. Kiểm tra working directory sạch
+# 0. Ensure a clean working directory
 git status
-# Nếu có uncommitted changes, hỏi người dùng:
-# - git stash để tạm lưu thay đổi
-# - hoặc git commit trước khi merge
+# If there are uncommitted changes, ask the user:
+# - git stash to save temporarily
+# - or git commit before merging
 
-# 1. Lấy thông tin branch hiện tại
+# 1. Check current branch info
 git branch -v
 
-# 2. Chuyển sang branch main và cập nhật code từ remote
+# 2. Switch to main and update from remote
 git checkout main
 git pull origin main
 
-# 3. Merge branch hiện tại vào main
+# 3. Merge the current branch into main
 git merge branch-name
 
-# 4. Kiểm tra xem có conflict hay không
-git status                     
-# Nếu có conflict, sửa các file conflict sau đó test ok thì cập nhật lại và commit:
+# 4. Check for conflicts
+git status
+# If conflicts exist, fix the files, then after tests pass, update and commit:
 git add .
 git commit

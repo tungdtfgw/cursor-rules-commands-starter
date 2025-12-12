@@ -1,1 +1,1 @@
-Sử dụng @Browser để thay người dùng test thử tính năng vừa tạo hoặc vừa sửa bằng cách tự nhập liệu vào các trường và nhấn các nút theo mô tả trong luồng công việc.
+Use @Browser to test the newly built or fixed feature on behalf of the user by filling fields and clicking buttons according to the described flow.

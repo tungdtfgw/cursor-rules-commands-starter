@@ -1,1 +1,1 @@
-Push code lên remote. Cần tên của branch, nếu chưa có thì hỏi lại. Nếu push vào main thì cần hỏi lại người dùng có muốn push vào main hay không, đã merge code trước hay chưa.
+Push code to remote. Requires the branch name; if missing, ask the user. If pushing to main, confirm the user wants to push to main and whether code has been merged beforehand.

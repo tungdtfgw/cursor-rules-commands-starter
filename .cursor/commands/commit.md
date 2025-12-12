@@ -1,1 +1,1 @@
-Tóm tắt các thay đổi đã thực hiện và commit với message là tóm tắt đó.
+Summarize the changes made and commit using that summary as the message.
