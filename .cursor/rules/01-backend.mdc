@@ -8,7 +8,7 @@ alwaysApply: false
 - **Architecture:** Layered (Controller -> Service -> Repository).
   - *Controller:* Validate input, parse request, send response. No business logic.
   - *Service:* Business logic, handle errors, transactions.
-  - *Repository:* Direct DB access (Prisma).
+  - *Repository:* Direct DB access via Supabase client/SQL (no Prisma).
 - **Naming:**
   - Files/Folders: `snake_case`
   - Classes: `PascalCase`
